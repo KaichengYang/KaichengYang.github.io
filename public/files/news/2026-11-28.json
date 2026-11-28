@@ -1,0 +1,18 @@
+{
+  "date": "2026-11-28",
+  "type": "new_pub",
+  "msgs": [
+    {
+      "type": "string",
+      "msg": "Our paper"
+    },
+    {
+      "type": "pub",
+      "project_id": "wang2026masking"
+    },
+    {
+      "type": "string",
+      "msg": "has been published in the Journal of Financial Markets."
+    }
+  ]
+}

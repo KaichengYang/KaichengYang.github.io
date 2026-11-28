@@ -1,0 +1,35 @@
+{
+  "authors": [
+    {
+      "id": "wwang"
+    },
+    {
+      "id": "kcyang",
+      "annotation": ["highlight"]
+    }
+  ],
+  "year": [
+    2026
+  ],
+  "date": "2026-11-28",
+  "type": [
+    "journal"
+  ],
+  "topic": [
+    "genai",
+    "bot",
+    "socialmedia"
+  ],
+  "highlight": [],
+  "links": [
+    {
+      "url": "https://doi.org/10.1016/j.finmar.2026.101098",
+      "name": "DOI"
+    }
+  ],
+  "altmetric": {
+    "doi_id": "10.1016/j.finmar.2026.101098"
+  },
+  "bibtex_string": "@article{wang2026masking,\n\ttitle={Masking the crowd: AI-generated content, return predictability, and market liquidity},\n\tauthor={Wang, Wei and Yang, Kai-Cheng},\n\tjournal={Journal of Financial Markets},\n\tpages={101098},\n\tyear={2026},\n\tpublisher={Elsevier},\n\tdoi={10.1016/j.finmar.2026.101098},\n\turl={https://doi.org/10.1016/j.finmar.2026.101098}}",
+  "abstract": "We examine how AI-generated content (AIGC) affects asset prices and market liquidity. We develop a token-valuation model in which AIGC both obscures and distorts human sentiment. The model yields two main predictions: AIGC retains return predictability conditional on human sentiment, and it reduces liquidity by lowering investors' ability to profit from sentiment dynamics and thus their willingness to absorb order flow. Using cryptocurrency and social media data, we show that bot activity, our proxy for AIGC, predicts returns for up to sixty days after controlling for human sentiment. Exploiting platform-wide bot purges, we also find that the price impact measures decline significantly, consistent with improved liquidity when AIGC is removed."
+}
