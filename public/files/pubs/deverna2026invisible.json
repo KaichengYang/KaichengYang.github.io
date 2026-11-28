@@ -2,7 +2,7 @@
   "authors": [
     {"id": "mdeverna"},
     {"id": "hyan"},
-    {"id": "kcyang"},
+    {"id": "kcyang", "annotation": ["highlight"]},
     {"id": "fmenczer"}
   ],
   "year": [2026],
