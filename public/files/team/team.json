@@ -64,13 +64,21 @@
       "name": "Claire Dekker",
       "role": "Ph.D. Student in Computer Science",
       "year": "Since 2025",
-      "photo": "/photos/cjdekker.png",
+      "photo": "/photos/cjdekker.jpg",
       "affiliation": "School of Computing, Binghamton University",
       "email": "cdekker@binghamton.edu",
       "links": [
         {
+          "name": "Website",
+          "url": "https://cjdekker.github.io/",
+          "icon": {
+            "prefix": "fas",
+            "icon": "link"
+          }
+        },
+        {
           "name": "LinkedIn",
-          "url": "https://www.linkedin.com/in/claire-dekker-21082b151/",
+          "url": "https://www.linkedin.com/in/claire-d-21082b151/",
           "icon": {
             "prefix": "fab",
             "icon": "linkedin"
